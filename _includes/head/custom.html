@@ -568,4 +568,8 @@
   /* ===== CV page (compact layout): end ===== */
 </style>
 
+{% comment %}Styles and script of a single page: set page_css / page_js in its front matter{% endcomment %}
+{% if page.page_css %}<link rel="stylesheet" href="{{ base_path }}/assets/css/{{ page.page_css }}">{% endif %}
+{% if page.page_js %}<script src="{{ base_path }}/assets/js/{{ page.page_js }}" defer></script>{% endif %}
+
 <!-- end custom head snippets -->
