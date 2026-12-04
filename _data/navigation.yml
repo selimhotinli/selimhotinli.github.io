@@ -3,16 +3,14 @@ main:
   - title: "CV"
     url: /cv/
 
-
+  - title: "Research"
+    url: /research/
 
   - title: "Cosmic Ecosystems"
     url: /cosmicecosystems/
 
   - title: "Moving Lens Effect"
     url: /movinglenseffect/
-
-  - title: "Research"
-    url: /research/
 
   - title: "Research Workflow"
     url: /workflow/
