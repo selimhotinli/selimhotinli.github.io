@@ -1,5 +1,10 @@
 # main links
 main:
+  - title: "CV"
+    url: /cv/
+
+
+
   - title: "Cosmic Ecosystems"
     url: /cosmicecosystems/
 
@@ -11,7 +16,3 @@ main:
 
   - title: "Research Workflow"
     url: /workflow/
-
-  - title: "CV"
-    url: /cv/
-

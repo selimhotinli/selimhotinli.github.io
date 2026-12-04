@@ -1,0 +1,403 @@
+# Publications shown on the CV page (_pages/cv.html), newest first within each list.
+#
+# The numbers on the page, the counts in the summary line and on the filter buttons, and the reference
+# numbers in the CV text are all worked out from this file. To add a paper, add an entry at the top of its
+# list; nothing else needs changing.
+#
+#   arxiv    arXiv number, ALWAYS IN QUOTES. The page links the title to it and reference numbers jump to
+#            it. Without quotes a number ending in 0 loses the 0, and references to the paper show a red "?".
+#   list     papers | collaboration : which of the two lists the entry is printed in. Spell it exactly;
+#            an entry with any other value is not shown.
+#   filter   first-author | student-led | collaboration : the one filter button that shows it (a single
+#            value, spelled exactly). Leave the line out if none applies. Every entry of the collaboration
+#            list carries "collaboration"; so do the many-author DESI papers that stay in the main list.
+#   single_author: true   only on single-author papers; they are counted in the summary line.
+#   authors, title, where : printed as written. HTML is allowed.
+
+# ---------------------------------------------------------------- papers
+
+- arxiv: "2612.02595"
+  list: papers
+  filter: collaboration
+  authors: "X. Chen, E. Chaussidon, <strong>S. C. Hotinli</strong>, H. Zhang, S. Ferraro, A. J. Ross, M. Rashkovetskyi et al. (DESI; the first seven authors precede 49 in alphabetical order)"
+  title: "Employing realistic baryonic feedback and adding cross-boundary pairs for primordial non-Gaussianity measurements using kinematic Sunyaev-Zel'dovich tomography with DESI DR2 and ACT DR6"
+  where: "<a href=\"https://arxiv.org/abs/2612.02595\">arXiv:2612.02595</a> (2026)"
+
+- arxiv: "2611.21721"
+  list: papers
+  filter: first-author
+  authors: "<strong>S. C. Hotinli</strong>, E. Chaussidon, S. Ferraro and K. M. Smith"
+  title: "Velocity Reconstruction from kSZ with SPT-3G and DESI-LS"
+  where: "<a href=\"https://arxiv.org/abs/2611.21721\">arXiv:2611.21721</a> (2026)"
+
+- arxiv: "2610.39977"
+  list: papers
+  filter: student-led
+  authors: "J. Y. L. Kwok, B. R. Guachalla, W. R. Coulton, <strong>S. C. Hotinli</strong> and E. Schaan"
+  title: "Mapping cluster angular momentum with the rotational kinetic Sunyaev–Zel'dovich effect"
+  where: "<a href=\"https://arxiv.org/abs/2610.39977\">arXiv:2610.39977</a> (2026)"
+
+- arxiv: "2609.17676"
+  list: papers
+  filter: first-author
+  single_author: true
+  authors: "<strong>S. C. Hotinli</strong>"
+  title: "The galaxy-electron cross-spectrum with ACT, SPT-3G and DESILS LRGs"
+  where: "<a href=\"https://arxiv.org/abs/2609.17676\">arXiv:2609.17676</a> (2026)"
+
+- arxiv: "2607.05513"
+  list: papers
+  authors: "N. Sailer, K. Smith, Y. Kvasiuk, A. Laguë and <strong>S. C. Hotinli</strong>"
+  title: "Optimal and exact wide-angle power spectrum estimation"
+  where: "<a href=\"https://arxiv.org/abs/2607.05513\">arXiv:2607.05513</a> (2026)"
+
+- arxiv: "2605.18938"
+  list: papers
+  filter: first-author
+  authors: "<strong>S. C. Hotinli</strong>, K. M. Smith, S. Ferraro, A. Beheshti, A. Kosowsky, E. Pierpaoli and E. Schaan"
+  title: "First detection of the moving lens effect with ACT and DESI LS"
+  where: "under review at <em>Nature</em>, <a href=\"https://arxiv.org/abs/2605.18938\">arXiv:2605.18938</a> (2026)"
+
+- arxiv: "2604.04867"
+  list: papers
+  filter: collaboration
+  authors: "E. Chaussidon, <strong>S. C. Hotinli</strong>, S. Ferraro, K. Smith, X. Chen et al. (DESI; the first five authors precede 47 in alphabetical order)"
+  title: "Measurement of the galaxy-velocity power spectrum of DESI tracers with the kinematic Sunyaev-Zeldovich effect using DESI DR2 and ACT DR6"
+  where: "<a href=\"https://arxiv.org/abs/2604.04867\">arXiv:2604.04867</a> (2026)"
+
+- arxiv: "2511.05653"
+  list: papers
+  filter: student-led
+  authors: "J. Adolff, <strong>S. C. Hotinli</strong> and N. Dalal"
+  title: "Probing Dark Energy Microphysics with kSZ Tomography"
+  where: "<a href=\"https://doi.org/10.33232/001c.162336\">Open J. Astrophys. <strong>9</strong> (2026)</a>, <a href=\"https://arxiv.org/abs/2511.05653\">arXiv:2511.05653</a>"
+
+- arxiv: "2509.18249"
+  list: papers
+  filter: student-led
+  authors: "N. Anil Kumar, M. Çalışkan, <strong>S. C. Hotinli</strong>, K. Smith and M. Kamionkowski"
+  title: "Novel Kinetic Sunyaev-Zel'dovich Estimator for Electron-Electron Correlations"
+  where: "<a href=\"https://doi.org/10.1103/th84-2vpd\">Phys. Rev. Lett. <strong>137</strong>, 101001 (2026)</a>, <a href=\"https://arxiv.org/abs/2509.18249\">arXiv:2509.18249</a>"
+
+- arxiv: "2506.21657"
+  list: papers
+  filter: first-author
+  authors: "<strong>S. C. Hotinli</strong>, K. M. Smith and S. Ferraro"
+  title: "Velocity reconstruction from KSZ: measuring f<sub>NL</sub> with ACT and DESILS"
+  where: "<a href=\"https://doi.org/10.1088/1475-7516/2026/10/015\">JCAP <strong>10</strong>, 015 (2026)</a>, <a href=\"https://arxiv.org/abs/2506.21657\">arXiv:2506.21657</a>"
+
+- arxiv: "2506.11188"
+  list: papers
+  filter: student-led
+  authors: "N. Anil Kumar, M. Çalışkan, <strong>S. C. Hotinli</strong>, M. Kamionkowski, S. Ferraro and K. Smith"
+  title: "Patchy Helium and Hydrogen Reionization from the Kinetic Sunyaev-Zel'dovich Effect and Galaxies"
+  where: "<a href=\"https://arxiv.org/abs/2506.11188\">arXiv:2506.11188</a> (2025)"
+
+- arxiv: "2502.05260"
+  list: papers
+  filter: student-led
+  authors: "A. J. Tishue, <strong>S. C. Hotinli</strong>, P. Adshead, E. D. Kovetz and M. S. Madhavacheril"
+  title: "Neutrino mass constraints from kinetic Sunyaev Zel'dovich tomography"
+  where: "<a href=\"https://doi.org/10.1103/6vyw-k3k9\">Phys. Rev. D <strong>111</strong>, 123556 (2025)</a>, <a href=\"https://arxiv.org/abs/2502.05260\">arXiv:2502.05260</a>"
+
+- arxiv: "2408.05264"
+  list: papers
+  filter: student-led
+  authors: "J. Krywonos, <strong>S. C. Hotinli</strong> and M. C. Johnson"
+  title: "Constraints on cosmology beyond ΛCDM with kinetic Sunyaev Zel'dovich velocity reconstruction"
+  where: "accepted in <a href=\"https://doi.org/10.1103/qwwp-xbby\">Phys. Rev. D (2026)</a>, <a href=\"https://arxiv.org/abs/2408.05264\">arXiv:2408.05264</a>"
+
+- arxiv: "2404.10825"
+  list: papers
+  filter: first-author
+  authors: "<strong>S. C. Hotinli</strong> and G. P. Holder"
+  title: "Probing the optical depth with galaxy number counts"
+  where: "<a href=\"https://arxiv.org/abs/2404.10825\">arXiv:2404.10825</a> (2024)"
+
+- arxiv: "2402.07988"
+  list: papers
+  filter: student-led
+  authors: "B. Buncher, G. Holder and <strong>S. C. Hotinli</strong>"
+  title: "Gravitational Lensing of Galaxy Clustering"
+  where: "<a href=\"https://doi.org/10.33232/001c.132332\">Open J. Astrophys. <strong>8</strong> (2025)</a>, <a href=\"https://arxiv.org/abs/2402.07988\">arXiv:2402.07988</a>"
+
+- arxiv: "2401.12280"
+  list: papers
+  filter: first-author
+  authors: "<strong>S. C. Hotinli</strong> and E. Pierpaoli"
+  title: "On the detectability of the moving lens signal in CMB experiments"
+  where: "<a href=\"https://doi.org/10.1088/1475-7516/2024/06/076\">JCAP <strong>06</strong>, 076 (2024)</a>, <a href=\"https://arxiv.org/abs/2401.12280\">arXiv:2401.12280</a>"
+
+- arxiv: "2312.02954"
+  list: papers
+  authors: "C. Trendafilova, <strong>S. C. Hotinli</strong> and J. Meyers"
+  title: "Improving constraints on inflation with CMB delensing"
+  where: "<a href=\"https://doi.org/10.1088/1475-7516/2024/06/017\">JCAP <strong>06</strong>, 017 (2024)</a>, <a href=\"https://arxiv.org/abs/2312.02954\">arXiv:2312.02954</a>"
+
+- arxiv: "2312.00118"
+  list: papers
+  filter: student-led
+  authors: "M. Çalışkan, N. Anil Kumar, <strong>S. C. Hotinli</strong> and M. Kamionkowski"
+  title: "Reconstructing patchy helium reionization using the cosmic microwave background and large-scale structure"
+  where: "<a href=\"https://doi.org/10.1088/1475-7516/2024/10/034\">JCAP <strong>10</strong>, 034 (2024)</a>, <a href=\"https://arxiv.org/abs/2312.00118\">arXiv:2312.00118</a>"
+
+- arxiv: "2311.18121"
+  list: papers
+  filter: student-led
+  authors: "E. Vanzan, M. Kamionkowski and <strong>S. C. Hotinli</strong>"
+  title: "Phenomenology of a vector-field-induced and possibly parity breaking compensated isocurvature perturbation"
+  where: "<a href=\"https://doi.org/10.1103/PhysRevD.109.083510\">Phys. Rev. D <strong>109</strong>, 083510 (2024)</a>, <a href=\"https://arxiv.org/abs/2311.18121\">arXiv:2311.18121</a>"
+
+- arxiv: "2309.15119"
+  list: papers
+  filter: student-led
+  authors: "N. Lee and <strong>S. C. Hotinli</strong>"
+  title: "Probing light relics through cosmic dawn"
+  where: "<a href=\"https://doi.org/10.1103/PhysRevD.109.043502\">Phys. Rev. D <strong>109</strong>, 043502 (2024)</a>, <a href=\"https://arxiv.org/abs/2309.15119\">arXiv:2309.15119</a>"
+
+- arxiv: "2306.15715"
+  list: papers
+  filter: first-author
+  authors: "<strong>S. C. Hotinli</strong>, N. Sabti, J. North and M. Kamionkowski"
+  title: "Unveiling neutrino halos with CMB lensing"
+  where: "<a href=\"https://doi.org/10.1103/PhysRevD.108.103504\">Phys. Rev. D <strong>108</strong>, 103504 (2023)</a>, <a href=\"https://arxiv.org/abs/2306.15715\">arXiv:2306.15715</a>"
+
+- arxiv: "2305.15462"
+  list: papers
+  filter: first-author
+  authors: "<strong>S. C. Hotinli</strong>, E. Pierpaoli, S. Ferraro and K. Smith"
+  title: "Transverse velocities and matter gradient correlations: A new signal and a new challenge to moving-lens analyses"
+  where: "<a href=\"https://doi.org/10.1103/PhysRevD.108.083508\">Phys. Rev. D <strong>108</strong>, 083508 (2023)</a>, <a href=\"https://arxiv.org/abs/2305.15462\">arXiv:2305.15462</a>"
+
+- arxiv: "2305.01672"
+  list: papers
+  filter: first-author
+  authors: "<strong>S. C. Hotinli</strong> and K. Ahn"
+  title: "Probing the Global 21 cm Background by Velocity-induced Dipole and Quadrupole Anisotropies"
+  where: "<a href=\"https://doi.org/10.3847/1538-4357/ad2209\">Astrophys. J. <strong>964</strong>, 21 (2024)</a>, <a href=\"https://arxiv.org/abs/2305.01672\">arXiv:2305.01672</a>"
+
+- arxiv: "2212.08004"
+  list: papers
+  filter: first-author
+  single_author: true
+  authors: "<strong>S. C. Hotinli</strong>"
+  title: "Cosmological probes of helium reionization"
+  where: "<a href=\"https://doi.org/10.1103/PhysRevD.108.043528\">Phys. Rev. D <strong>108</strong>, 043528 (2023)</a>, <a href=\"https://arxiv.org/abs/2212.08004\">arXiv:2212.08004</a>"
+
+- arxiv: "2209.03973"
+  list: papers
+  authors: "S. Foreman, <strong>S. C. Hotinli</strong>, M. S. Madhavacheril, A. van Engelen and C. D. Kreisch"
+  title: "Subtracting the kinetic Sunyaev-Zeldovich effect from the cosmic microwave background with surveys of large-scale structure"
+  where: "<a href=\"https://doi.org/10.1103/PhysRevD.107.083502\">Phys. Rev. D <strong>107</strong>, 083502 (2023)</a>, <a href=\"https://arxiv.org/abs/2209.03973\">arXiv:2209.03973</a>"
+
+- arxiv: "2208.02829"
+  list: papers
+  filter: student-led
+  authors: "N. Anil Kumar, <strong>S. C. Hotinli</strong> and M. Kamionkowski"
+  title: "Uncorrelated compensated isocurvature perturbations from kinetic Sunyaev-Zeldovich tomography"
+  where: "<a href=\"https://doi.org/10.1103/PhysRevD.107.043504\">Phys. Rev. D <strong>107</strong>, 043504 (2023)</a>, <a href=\"https://arxiv.org/abs/2208.02829\">arXiv:2208.02829</a>"
+
+- arxiv: "2207.07660"
+  list: papers
+  filter: first-author
+  authors: "<strong>S. C. Hotinli</strong>, S. Ferraro, G. P. Holder, M. C. Johnson, M. Kamionkowski and P. La Plante"
+  title: "Probing helium reionization with kinetic Sunyaev-Zel'dovich tomography"
+  where: "<a href=\"https://doi.org/10.1103/PhysRevD.107.103517\">Phys. Rev. D <strong>107</strong>, 103517 (2023)</a>, <a href=\"https://arxiv.org/abs/2207.07660\">arXiv:2207.07660</a>"
+
+- arxiv: "2207.05687"
+  list: papers
+  filter: student-led
+  authors: "N. Lee, <strong>S. C. Hotinli</strong> and M. Kamionkowski"
+  title: "Probing cosmic birefringence with polarized Sunyaev-Zel'dovich tomography"
+  where: "<a href=\"https://doi.org/10.1103/PhysRevD.106.083518\">Phys. Rev. D <strong>106</strong>, 083518 (2022)</a>, <a href=\"https://arxiv.org/abs/2207.05687\">arXiv:2207.05687</a>"
+
+- arxiv: "2205.03423"
+  list: papers
+  filter: student-led
+  authors: "N. Anil Kumar, G. Sato-Polito, M. Kamionkowski and <strong>S. C. Hotinli</strong>"
+  title: "Primordial trispectrum from kinetic Sunyaev-Zel'dovich tomography"
+  where: "<a href=\"https://doi.org/10.1103/PhysRevD.106.063533\">Phys. Rev. D <strong>106</strong>, 063533 (2022)</a>, <a href=\"https://arxiv.org/abs/2205.03423\">arXiv:2205.03423</a>"
+
+- arxiv: "2204.12503"
+  list: papers
+  filter: first-author
+  authors: "<strong>S. C. Hotinli</strong>, G. P. Holder, M. C. Johnson and M. Kamionkowski"
+  title: "Cosmology from the kinetic polarized Sunyaev Zel'dovich effect"
+  where: "<a href=\"https://doi.org/10.1088/1475-7516/2022/10/026\">JCAP <strong>10</strong>, 026 (2022)</a>, <a href=\"https://arxiv.org/abs/2204.12503\">arXiv:2204.12503</a>"
+
+- arxiv: "2112.06943"
+  list: papers
+  filter: first-author
+  authors: "<strong>S. C. Hotinli</strong>, D. J. E. Marsh and M. Kamionkowski"
+  title: "Probing ultralight axions with the 21-cm signal during cosmic dawn"
+  where: "<a href=\"https://doi.org/10.1103/PhysRevD.106.043529\">Phys. Rev. D <strong>106</strong>, 043529 (2022)</a>, <a href=\"https://arxiv.org/abs/2112.06943\">arXiv:2112.06943</a>"
+
+- arxiv: "2111.15036"
+  list: papers
+  filter: first-author
+  authors: "<strong>S. C. Hotinli</strong>, J. Meyers, C. Trendafilova, D. Green and A. van Engelen"
+  title: "The benefits of CMB delensing"
+  where: "<a href=\"https://doi.org/10.1088/1475-7516/2022/04/020\">JCAP <strong>04</strong>, 020 (2022)</a>, <a href=\"https://arxiv.org/abs/2111.15036\">arXiv:2111.15036</a>"
+
+- arxiv: "2111.11526"
+  list: papers
+  filter: student-led
+  authors: "J. Cayuso, R. Bloch, <strong>S. C. Hotinli</strong>, M. C. Johnson and F. McCarthy"
+  title: "Velocity reconstruction with the cosmic microwave background and galaxy surveys"
+  where: "<a href=\"https://doi.org/10.1088/1475-7516/2023/02/051\">JCAP <strong>02</strong>, 051 (2023)</a>, <a href=\"https://arxiv.org/abs/2111.11526\">arXiv:2111.11526</a>"
+
+- arxiv: "2110.01619"
+  list: papers
+  filter: student-led
+  authors: "L. Ji, <strong>S. C. Hotinli</strong> and M. Kamionkowski"
+  title: "Cross-correlation of the polarizations of the 21-cm and cosmic microwave backgrounds"
+  where: "<a href=\"https://doi.org/10.1103/PhysRevD.107.123533\">Phys. Rev. D <strong>107</strong>, 123533 (2023)</a>, <a href=\"https://arxiv.org/abs/2110.01619\">arXiv:2110.01619</a>"
+
+- arxiv: "2108.02207"
+  list: papers
+  filter: first-author
+  authors: "<strong>S. C. Hotinli</strong>, K. M. Smith, M. S. Madhavacheril and M. Kamionkowski"
+  title: "Cosmology with the moving lens effect"
+  where: "<a href=\"https://doi.org/10.1103/PhysRevD.104.083529\">Phys. Rev. D <strong>104</strong>, 083529 (2021)</a>, <a href=\"https://arxiv.org/abs/2108.02207\">arXiv:2108.02207</a>"
+
+- arxiv: "2106.11979"
+  list: papers
+  filter: first-author
+  authors: "<strong>S. C. Hotinli</strong>, T. Binnie, J. B. Muñoz, B. R. Dinda and M. Kamionkowski"
+  title: "Probing compensated isocurvature with the 21-cm signal during cosmic dawn"
+  where: "<a href=\"https://doi.org/10.1103/PhysRevD.104.063536\">Phys. Rev. D <strong>104</strong>, 063536 (2021)</a>, <a href=\"https://arxiv.org/abs/2106.11979\">arXiv:2106.11979</a>"
+
+- arxiv: "2012.09851"
+  list: papers
+  filter: first-author
+  authors: "<strong>S. C. Hotinli</strong> and M. C. Johnson"
+  title: "Reconstructing large scales at cosmic dawn"
+  where: "<a href=\"https://doi.org/10.1103/PhysRevD.105.063522\">Phys. Rev. D <strong>105</strong>, 063522 (2022)</a>, <a href=\"https://arxiv.org/abs/2012.09851\">arXiv:2012.09851</a>"
+
+- arxiv: "2006.03060"
+  list: papers
+  filter: first-author
+  authors: "<strong>S. C. Hotinli</strong>, M. C. Johnson and J. Meyers"
+  title: "Optimal filters for the moving lens effect"
+  where: "<a href=\"https://doi.org/10.1103/PhysRevD.103.043536\">Phys. Rev. D <strong>103</strong>, 043536 (2021)</a>, <a href=\"https://arxiv.org/abs/2006.03060\">arXiv:2006.03060</a>"
+
+- arxiv: "1912.07619"
+  list: papers
+  authors: "W. R. Coulton, P. D. Meerburg, D. G. Baker, <strong>S. C. Hotinli</strong>, A. J. Duivenvoorden and A. van Engelen"
+  title: "Minimizing gravitational lensing contributions to the primordial bispectrum covariance"
+  where: "<a href=\"https://doi.org/10.1103/PhysRevD.101.123504\">Phys. Rev. D <strong>101</strong>, 123504 (2020)</a>, <a href=\"https://arxiv.org/abs/1912.07619\">arXiv:1912.07619</a>"
+
+- arxiv: "1908.08953"
+  list: papers
+  filter: first-author
+  authors: "<strong>S. C. Hotinli</strong>, J. B. Mertens, M. C. Johnson and M. Kamionkowski"
+  title: "Probing correlated compensated isocurvature perturbations using scale-dependent galaxy bias"
+  where: "<a href=\"https://doi.org/10.1103/PhysRevD.100.103528\">Phys. Rev. D <strong>100</strong>, 103528 (2019)</a>, <a href=\"https://arxiv.org/abs/1908.08953\">arXiv:1908.08953</a>"
+
+- arxiv: "1904.05348"
+  list: papers
+  filter: first-author
+  authors: "<strong>S. C. Hotinli</strong>, M. Kamionkowski and A. H. Jaffe"
+  title: "The search for statistical anisotropy in the gravitational-wave background with pulsar timing arrays"
+  where: "<a href=\"https://doi.org/10.21105/astro.1904.05348\">Open J. Astrophys. <strong>2</strong>, 8 (2019)</a>, <a href=\"https://arxiv.org/abs/1904.05348\">arXiv:1904.05348</a>"
+
+- arxiv: "1812.03167"
+  list: papers
+  filter: first-author
+  authors: "<strong>S. C. Hotinli</strong>, J. Meyers, N. Dalal, A. H. Jaffe, M. C. Johnson, J. B. Mertens, M. Münchmeyer, K. M. Smith and A. van Engelen"
+  title: "Transverse Velocities with the Moving Lens Effect"
+  where: "<a href=\"https://doi.org/10.1103/PhysRevLett.123.061301\">Phys. Rev. Lett. <strong>123</strong>, 061301 (2019)</a>, <a href=\"https://arxiv.org/abs/1812.03167\">arXiv:1812.03167</a>"
+
+- arxiv: "1710.08913"
+  list: papers
+  filter: first-author
+  authors: "<strong>S. C. Hotinli</strong>, J. Frazer, A. H. Jaffe, J. Meyers, L. C. Price and E. R. M. Tarrant"
+  title: "Effect of reheating on predictions following multiple-field inflation"
+  where: "<a href=\"https://doi.org/10.1103/PhysRevD.97.023511\">Phys. Rev. D <strong>97</strong>, 023511 (2018)</a>, <a href=\"https://arxiv.org/abs/1710.08913\">arXiv:1710.08913</a>"
+
+# ---------------------------------------------------------------- collaboration
+
+- arxiv: "2512.15833"
+  list: collaboration
+  filter: collaboration
+  authors: "I. Abril-Cabezas et al. (Simons Observatory)"
+  title: "The Simons Observatory: forecasted constraints on primordial gravitational waves with the expanded array of Small Aperture Telescopes"
+  where: "<a href=\"https://doi.org/10.1088/1475-7516/2026/04/051\">JCAP <strong>04</strong>, 051 (2026)</a>, <a href=\"https://arxiv.org/abs/2512.15833\">arXiv:2512.15833</a>"
+
+- arxiv: "2503.01791"
+  list: collaboration
+  filter: collaboration
+  authors: "N. Dachlythra et al. (Simons Observatory)"
+  title: "The Simons Observatory: Quantifying the impact of beam chromaticity on large-scale B-mode science"
+  where: "<a href=\"https://doi.org/10.1088/1475-7516/2025/10/005\">JCAP <strong>10</strong>, 005 (2025)</a>, <a href=\"https://arxiv.org/abs/2503.01791\">arXiv:2503.01791</a>"
+
+- arxiv: "2503.00636"
+  list: collaboration
+  filter: collaboration
+  authors: "M. Abitbol et al. (Simons Observatory)"
+  title: "The Simons Observatory: science goals and forecasts for the enhanced Large Aperture Telescope"
+  where: "<a href=\"https://doi.org/10.1088/1475-7516/2025/08/034\">JCAP <strong>08</strong>, 034 (2025)</a>, <a href=\"https://arxiv.org/abs/2503.00636\">arXiv:2503.00636</a>"
+
+- arxiv: "2203.07638"
+  list: collaboration
+  filter: collaboration
+  authors: "C. L. Chang et al."
+  title: "Snowmass2021 Cosmic Frontier: Cosmic Microwave Background Measurements White Paper"
+  where: "<a href=\"https://arxiv.org/abs/2203.07638\">arXiv:2203.07638</a> (2022)"
+
+- arxiv: "2203.08024"
+  list: collaboration
+  filter: collaboration
+  authors: "K. Abazajian et al. (CMB-S4)"
+  title: "Snowmass 2021 CMB-S4 White Paper"
+  where: "<a href=\"https://arxiv.org/abs/2203.08024\">arXiv:2203.08024</a> (2022)"
+
+- arxiv: "2203.05728"
+  list: collaboration
+  filter: collaboration
+  authors: "S. Aiola et al. (CMB-HD)"
+  title: "Snowmass2021 CMB-HD White Paper"
+  where: "<a href=\"https://arxiv.org/abs/2203.05728\">arXiv:2203.05728</a> (2022)"
+
+- arxiv: "2012.09874"
+  list: collaboration
+  filter: collaboration
+  authors: "S. S. AbdusSalam et al."
+  title: "Simple and statistically sound recommendations for analysing physical theories"
+  where: "<a href=\"https://doi.org/10.1088/1361-6633/ac60ac\">Rept. Prog. Phys. <strong>85</strong>, 052201 (2022)</a>, <a href=\"https://arxiv.org/abs/2012.09874\">arXiv:2012.09874</a>"
+
+- arxiv: "2009.03287"
+  list: collaboration
+  filter: collaboration
+  authors: "P. Stöcker et al. (GAMBIT Cosmology Workgroup)"
+  title: "Strengthening the bound on the mass of the lightest neutrino with terrestrial and cosmological experiments"
+  where: "<a href=\"https://doi.org/10.1103/PhysRevD.103.123508\">Phys. Rev. D <strong>103</strong>, 123508 (2021)</a>, <a href=\"https://arxiv.org/abs/2009.03287\">arXiv:2009.03287</a>"
+
+- arxiv: "2009.03286"
+  list: collaboration
+  filter: collaboration
+  authors: "J. J. Renk et al. (GAMBIT Cosmology Workgroup)"
+  title: "CosmoBit: A GAMBIT module for computing cosmological observables and likelihoods"
+  where: "<a href=\"https://doi.org/10.1088/1475-7516/2021/02/022\">JCAP <strong>02</strong>, 022 (2021)</a>, <a href=\"https://arxiv.org/abs/2009.03286\">arXiv:2009.03286</a>"
+
+- arxiv: "1909.01592"
+  list: collaboration
+  filter: collaboration
+  authors: "K. Basu et al."
+  title: "A space mission to map the entire observable universe using the CMB as a backlight"
+  where: "<a href=\"https://doi.org/10.1007/s10686-021-09748-2\">Exper. Astron. <strong>51</strong>, 1555 (2021)</a>, <a href=\"https://arxiv.org/abs/1909.01592\">arXiv:1909.01592</a>"
+
+- arxiv: "1909.01591"
+  list: collaboration
+  filter: collaboration
+  authors: "J. Delabrouille et al."
+  title: "Microwave spectro-polarimetry of matter and radiation across space and time"
+  where: "<a href=\"https://doi.org/10.1007/s10686-021-09721-z\">Exper. Astron. <strong>51</strong>, 1471 (2021)</a>, <a href=\"https://arxiv.org/abs/1909.01591\">arXiv:1909.01591</a>"
+
+- arxiv: "1907.08284"
+  list: collaboration
+  filter: collaboration
+  authors: "M. H. Abitbol et al. (Simons Observatory)"
+  title: "The Simons Observatory: Astro2020 Decadal Project Whitepaper"
+  where: "Bull. Am. Astron. Soc. <strong>51</strong>, 147 (2019), <a href=\"https://arxiv.org/abs/1907.08284\">arXiv:1907.08284</a>"
+

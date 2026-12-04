@@ -1,0 +1,19 @@
+{%- comment -%}
+  A reference number on the CV page: {% raw %}{% include cv-ref.html id="2605.18938" %}{% endraw %}
+  It prints the number that paper has in the publication list (worked out from _data/publications.yml)
+  and links to its entry. A paper that is not in that file shows as a red question mark.
+  The dashes in the tags strip every space and line break around the output, so the number sits
+  tight against the text on either side.
+{%- endcomment -%}
+{%- assign _id = include.id | append: "" -%}
+{%- assign _papers = site.data.publications | where: "list", "papers" -%}
+{%- assign _collab = site.data.publications | where: "list", "collaboration" -%}
+{%- assign _n = "?" -%}
+{%- for _p in _papers -%}{%- assign _a = _p.arxiv | append: "" -%}{%- if _a == _id -%}{%- assign _n = forloop.index -%}{%- endif -%}{%- endfor -%}
+{%- for _p in _collab -%}{%- assign _a = _p.arxiv | append: "" -%}{%- if _a == _id -%}{%- assign _n = _papers.size | plus: forloop.index -%}{%- endif -%}{%- endfor -%}
+{%- if _n == "?" -%}
+<span class="cv-ref--missing" title="No entry {{ _id }} in _data/publications.yml">?</span>
+{%- else -%}
+<a class="cv-ref" href="#pub-{{ _id }}" aria-label="Publication {{ _n }}">{{ _n }}</a>
+{%- endif -%}
+{%- comment -%} keep this line: it removes the line break at the end of the file {%- endcomment -%}

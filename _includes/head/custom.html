@@ -486,6 +486,86 @@
     .map-row__from { text-align: left; flex: none; }
     .map-row__arrow { transform: rotate(90deg); }
   }
+
+  /* ===== CV page (compact layout): begin ===== */
+  /* CV page, compact layout: one line per entry as in the PDF CV, in the site's own palette and type.
+     Everything is scoped to .cvc, the wrapper of the CV page content. */
+  .cvc{font-size:14.5px;line-height:1.5;color:#e6edf3}
+  .cvc p,.cvc li,.cvc ul,.cvc ol{font-size:1em}
+  .cvc p{margin:0 0 .5em}
+  .cvc a{text-underline-offset:.15em}
+
+  /* title row: page title and the date of the last update */
+  .cvc-top{display:flex;flex-wrap:wrap;align-items:baseline;gap:.4em 1em;margin:0 0 .7em}
+  .cvc-top h1.page__title{margin:0;font-size:1.7em;line-height:1.2}
+  .cv-stamp{font-size:.85em;color:#8b949e}
+
+  /* section index */
+  .cvc .research-nav{gap:.35em;margin:0;padding:0;border:0}
+  .cvc .research-nav a{padding:.18em .7em;font-size:.78em;text-decoration:none !important}
+
+  /* sections: heading with a rule under it, as in the PDF */
+  .cvc .research-section{margin:1.3em 0 0;padding:0;border:0;scroll-margin-top:1.2em}
+  .cvc .research-section h2{margin:0 0 .5em;padding:0 0 .25em;font-size:1.1em;line-height:1.3;border-bottom:1px solid #30363d}
+  .cvc h3{margin:.8em 0 .3em;font-size:.95em;font-weight:600;line-height:1.4;color:#e6edf3}
+
+  /* an entry: title and place on the left, dates on the right, detail underneath */
+  .cv-row{margin:0 0 .4em}
+  .cv-row__head{display:flex;justify-content:space-between;align-items:baseline;gap:1.5em}
+  .cv-row__title strong{font-weight:600;color:#e6edf3}
+  .cv-row__date{flex:none;font-size:.9em;color:#8b949e;white-space:nowrap;font-variant-numeric:tabular-nums}
+  .cv-row__detail{font-size:.92em;line-height:1.45;color:#8b949e}
+  .cv-row--current .cv-row__title strong,.cv-row--current .cv-row__date{color:#20c997}
+
+  /* lists */
+  .cvc ul{margin:.15em 0 .45em;padding-left:1.25em}
+  .cvc li{margin:0 0 .2em}
+  .cvc li ul{margin:.15em 0 .1em}
+  .cvc li li{color:#c5ccd3}
+  .cv-results li li{list-style:'\002013\0000a0\0000a0'}
+  .cvc li,.cv-row__detail{text-wrap:pretty}
+  .cv-small{margin:.5em 0 0 !important;font-size:.9em !important;color:#8b949e}
+
+  /* reference numbers */
+  a.cv-ref{display:inline;white-space:nowrap;padding:.1em .38em;font-size:.82em;color:#20c997;text-decoration:none;background:#161b22;border:1px solid #30363d;border-radius:4px}
+  a.cv-ref:hover{border-color:#20c997}
+  /* a reference to a paper that is not in _data/publications.yml shows as a red question mark */
+  .cv-ref--missing{padding:.1em .38em;font-size:.82em;color:#ff7b72;border:1px solid #ff7b72;border-radius:4px}
+
+  /* multi-column lists keep the rows of the PDF: items run down each column, rows stay aligned.
+     The number of rows is set on the list itself, e.g. <ul class="cv-grid cv-grid--2" style="--rows:5">;
+     rows x columns must hold every item, or the extra ones spill into a squeezed extra column. */
+  .cv-grid{display:grid;grid-auto-flow:column;grid-template-rows:repeat(var(--rows,5),auto);column-gap:2em;row-gap:.12em}
+  .cv-grid li{margin:0;list-style:disc}
+  .cv-grid--2{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .cv-grid--3{grid-template-columns:repeat(3,minmax(0,1fr))}
+
+  /* publications */
+  .cvc .cv-filters{margin:.5em 0 .7em}
+  .cv-filters a.is-on{color:#0d1117 !important;background:#20c997;border-color:#20c997}
+  /* the filter buttons need JavaScript; without it they are hidden and the full list shows */
+  .no-js .cv-filters{display:none}
+  ol.cv-pubs{list-style:none;margin:0;padding:0}
+  ol.cv-pubs li{display:grid;grid-template-columns:2.5em minmax(0,1fr);margin:0 0 .35em;font-size:.92em;line-height:1.45;scroll-margin-top:1.5em}
+  /* the grid display above would otherwise override the hidden attribute that the filter sets */
+  ol.cv-pubs li[hidden]{display:none}
+  ol.cv-pubs li:target,ol.cv-pubs li.is-target,ol.cv-pubs li:focus{outline:1px solid #20c997;outline-offset:.3em;border-radius:4px}
+  .cv-pubs__n{color:#8b949e;font-variant-numeric:tabular-nums}
+  .cv-pubs__where{color:#8b949e}
+  .cv-pubs__where a,.cv-thesis__p a{color:#8b949e}
+  .cv-pubs__where strong{font-weight:600}
+  /* a dense list: links lose their underline until hovered, and a journal reference or arXiv number is never split */
+  ol.cv-pubs a,.cv-thesis__p a{text-decoration:none}
+  ol.cv-pubs a:hover,.cv-thesis__p a:hover{text-decoration:underline}
+  .cv-pubs__where a{white-space:nowrap}
+  .cv-thesis__p{font-size:.92em !important}
+
+  @media (max-width:600px){
+    .cv-grid{grid-auto-flow:row;grid-template-columns:1fr;grid-template-rows:none}
+    .cv-row__head{display:block}
+    .cv-row__date{display:block;white-space:normal}
+  }
+  /* ===== CV page (compact layout): end ===== */
 </style>
 
 <!-- end custom head snippets -->

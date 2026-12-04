@@ -1,0 +1,263 @@
+---
+layout: cv
+title: "CV"
+permalink: /cv/
+author_profile: true
+updated: "December 2026"
+redirect_from:
+  - /resume
+---
+
+{% include base_path %}
+
+{% comment %}
+  The CV page. Its styles are the "CV page" block in _includes/head/custom.html; the filter buttons are
+  assets/js/cv.js; the wrapper and the script tag are in _layouts/cv.html.
+
+  Publications come from _data/publications.yml. Their numbers, the counts on the filter buttons and the
+  reference numbers in the text below are worked out from that file. To cite a paper in the text, write
+      &nbsp;{% raw %}{% include cv-ref.html id="2605.18938" %}{% endraw %}
+  right after the word it follows (the &nbsp; keeps the number on the same line as that word).
+
+  Change "updated" above when the page changes.
+{% endcomment %}
+
+<div class="cvc-top"><h1 class="page__title">{{ page.title }}</h1><span class="cv-stamp">Updated {{ page.updated }}</span><div class="research-nav"><a href="#publications">Publications</a></div></div>
+
+<div id="research" class="research-section research-section--flush">
+<h2>Research</h2>
+<p>I work as a data-oriented astrophysicist and cosmologist. My research bridges cosmology and astrophysics through multi-tracer analyses of large-scale structure and cosmic microwave background (CMB) data. I develop novel and advanced methods and apply them to the newest data sets.</p>
+</div>
+
+
+<div id="appointments" class="research-section">
+<h2>Appointments</h2>
+<div class="cv-row cv-row--current">
+  <div class="cv-row__head"><span class="cv-row__title"><strong>P. J. E. Peebles Fellow (5 years)</strong>, Perimeter Institute for Theoretical Physics, Canada</span><span class="cv-row__date">Oct. 2023–present</span></div>
+</div>
+<div class="cv-row">
+  <div class="cv-row__head"><span class="cv-row__title"><strong>Horizon Fellow (three-year fellowship)</strong>, Johns Hopkins University, USA</span><span class="cv-row__date">Feb. 2021–Sept. 2023</span></div>
+</div>
+<div class="cv-row">
+  <div class="cv-row__head"><span class="cv-row__title"><strong>Postdoctoral Research Associate</strong>, Imperial College London, UK</span><span class="cv-row__date">Nov. 2020–Jan. 2021</span></div>
+  <div class="cv-row__detail">Held while COVID-19 travel restrictions delayed the move to Johns Hopkins.</div>
+</div>
+</div>
+
+
+<div id="education" class="research-section">
+<h2>Education</h2>
+<div class="cv-row">
+  <div class="cv-row__head"><span class="cv-row__title"><strong>PhD in Physics</strong>, Imperial College London</span><span class="cv-row__date">2016–2020</span></div>
+  <div class="cv-row__detail">Thesis: <a href="https://doi.org/10.25560/85382"><em>New directions in cosmology and astrophysics</em></a>. Adviser: Andrew H. Jaffe.</div>
+</div>
+<div class="cv-row">
+  <div class="cv-row__head"><span class="cv-row__title"><strong>MSc in Physics, with Distinction</strong>, Imperial College London</span><span class="cv-row__date">2014–2016</span></div>
+  <div class="cv-row__detail">Advisers: Andrew H. Jaffe and Carlo Contaldi.</div>
+</div>
+<div class="cv-row">
+  <div class="cv-row__head"><span class="cv-row__title"><strong>BSc in Physics, First Class</strong>, Boğaziçi University, Istanbul</span><span class="cv-row__date">2009–2014</span></div>
+  <div class="cv-row__detail">Adviser: Veysi Erkcan Özcan.</div>
+</div>
+</div>
+
+
+<div id="fellowships" class="research-section">
+<h2>Fellowships and awards</h2>
+<div class="cv-row">
+  <div class="cv-row__head"><span class="cv-row__title"><strong>P. J. E. Peebles Fellowship</strong>, Perimeter Institute for Theoretical Physics</span><span class="cv-row__date">2023–2028</span></div>
+  <div class="cv-row__detail">A competitive five-year prize senior postdoctoral fellowship, with its own research budget.</div>
+</div>
+<div class="cv-row">
+  <div class="cv-row__head"><span class="cv-row__title"><strong>Horizon Fellowship in Cosmology and Gravitation</strong>, Johns Hopkins University</span><span class="cv-row__date">2021–2023</span></div>
+  <div class="cv-row__detail">A competitive prize postdoctoral fellowship, with its own research budget.</div>
+</div>
+<div class="cv-row">
+  <div class="cv-row__head"><span class="cv-row__title"><strong>Balzan Fellowship</strong>, New College, Oxford, and Johns Hopkins University</span><span class="cv-row__date">2019</span></div>
+</div>
+<div class="cv-row">
+  <div class="cv-row__head"><span class="cv-row__title"><strong>President's Scholarship</strong>, Imperial College London</span><span class="cv-row__date">2016–2020</span></div>
+  <div class="cv-row__detail">A prize doctoral scholarship covering fees and stipend, awarded in a competition across the College.</div>
+</div>
+</div>
+
+
+<div id="results" class="research-section">
+<h2>Selected results</h2>
+<ul class="cv-results">
+<li>The <strong><em>first detection</em></strong> of the moving lens effect, with ACT maps and DESI Legacy Imaging galaxies&nbsp;{% include cv-ref.html id="2605.18938" %}.
+<ul>
+<li>the first proposal for measuring large-scale transverse velocities through the moving lens effect&nbsp;{% include cv-ref.html id="1812.03167" %};</li>
+<li>the first demonstration of how the growth rate of structure can be measured with three-component velocity measurements&nbsp;{% include cv-ref.html id="2108.02207" %};</li>
+<li>the first assessments of foreground contamination with simulations&nbsp;{% include cv-ref.html id="2305.15462" %}&nbsp;{% include cv-ref.html id="2401.12280" %}.</li>
+</ul></li>
+<li>Measuring velocities with the kSZ effect, a career-long programme I have led:
+<ul>
+<li>the <strong><em>first three-dimensional velocity reconstruction</em></strong> from an imaging survey, with a new framework and pipeline&nbsp;{% include cv-ref.html id="2506.21657" %};</li>
+<li>the <strong><em>highest-significance kSZ measurement to date</em></strong> and the most stringent constraint on primordial non-Gaussianity from velocities, in Chaussidon, Hotinli et&nbsp;al.&nbsp;{% include cv-ref.html id="2604.04867" %}, with the first detection of the reconstructed velocity autocorrelation and the first kSZ detections with DESI ELGs and QSOs;</li>
+<li>the <strong><em>first kSZ velocity reconstruction with the South Pole Telescope</em></strong>&nbsp;{% include cv-ref.html id="2611.21721" %}, including the first detection at 220 GHz;</li>
+<li>the <strong><em>first constraints</em></strong> from kSZ velocity reconstruction on primordial non-Gaussianity and compensated isocurvature, in Krywonos et&nbsp;al.&nbsp;{% include cv-ref.html id="2408.05264" %}, which also ruled out a non-linear Gpc-scale local void and bounded an intrinsic difference between the rest frames of the CMB and large-scale structure below ∼ 14 km/s at 68 per cent confidence;</li>
+<li>the <strong><em>science case</em></strong> for kSZ tomography, in first-author papers by students I advised&nbsp;{% include cv-ref.html id="2205.03423" %}&nbsp;{% include cv-ref.html id="2208.02829" %}&nbsp;{% include cv-ref.html id="2502.05260" %}&nbsp;{% include cv-ref.html id="2311.18121" %}&nbsp;{% include cv-ref.html id="2511.05653" %}.</li>
+</ul></li>
+<li>A single-author paper&nbsp;{% include cv-ref.html id="2609.17676" %} in which I developed the small-scale estimator and measured the <strong><em>galaxy–electron cross-spectrum</em></strong> of DESI Legacy Imaging LRGs, which traces the ionized gas around galaxies, with ACT and, <strong><em>for the first time, SPT-3G</em></strong>. The gas within the virial radius of LRG halos is around 30 percent of their cosmic baryon fraction.</li>
+<li>New directions for <strong><em>cosmological astrophysics</em></strong> from cross-correlations: the clustering of all ionized gas, independently of how galaxies occupy halos&nbsp;{% include cv-ref.html id="2509.18249" %}, and helium and hydrogen reionization&nbsp;{% include cv-ref.html id="2207.07660" %}&nbsp;{% include cv-ref.html id="2212.08004" %}&nbsp;{% include cv-ref.html id="2506.11188" %}&nbsp;{% include cv-ref.html id="2312.00118" %}.</li>
+<li>Led a study on the benefits of delensing the CMB&nbsp;{% include cv-ref.html id="2111.15036" %} and authored the public <code>CLASS_delens</code> code, a <strong><em>default pipeline for official CMB-S4 forecasts</em></strong> until the project's cancellation.</li>
+</ul>
+</div>
+
+
+<div id="leadership" class="research-section">
+<h2>Leadership and collaborations</h2>
+<div class="cv-row">
+  <div class="cv-row__head"><span class="cv-row__title"><strong>Cosmic Ecosystems</strong>, Perimeter Institute</span><span class="cv-row__date">28 July–1 Aug. 2025</span></div>
+  <div class="cv-row__detail">Lead organizer of an international conference on how galaxies exchange gas with the cosmic web. Its 63 talks are recorded on PIRSA. <a href="{{ base_path }}/cosmicecosystems/">Conference website</a>.</div>
+</div>
+<div class="cv-row cv-row--current">
+  <div class="cv-row__head"><span class="cv-row__title"><strong>Simons Observatory</strong>, member</span><span class="cv-row__date">2018–present</span></div>
+</div>
+<div class="cv-row cv-row--current">
+  <div class="cv-row__head"><span class="cv-row__title"><strong>Dark Energy Spectroscopic Instrument (DESI)</strong>, external collaborator</span><span class="cv-row__date">2025–present</span></div>
+</div>
+<div class="cv-row">
+  <div class="cv-row__head"><span class="cv-row__title"><strong>CMB-S4</strong>, member until the project's cancellation</span><span class="cv-row__date">2021–2025</span></div>
+</div>
+<p class="cv-small">My analyses also use public data from ACT, SPT-3G, <em>Planck</em>, unWISE and the DESI Legacy Imaging Surveys.</p>
+</div>
+
+
+<div id="teaching" class="research-section">
+<h2>Teaching</h2>
+<div class="cv-row">
+  <div class="cv-row__head"><span class="cv-row__title"><strong>Lecture, "Using LLMs as agents for research"</strong>, York University</span><span class="cv-row__date">2026</span></div>
+  <div class="cv-row__detail">How the models work, their failure modes, research workflows, and independent verification of calculations and code.</div>
+</div>
+<div class="cv-row">
+  <div class="cv-row__head"><span class="cv-row__title"><strong>Guest lecture, Introduction to Cosmology</strong>, Johns Hopkins University</span><span class="cv-row__date">2022–23</span></div>
+  <div class="cv-row__detail">A lecture on dark matter, from first principles to the observational evidence.</div>
+</div>
+<div class="cv-row">
+  <div class="cv-row__head"><span class="cv-row__title"><strong>Tutorial, "How to use LLMs for programming"</strong>, Perimeter Institute</span><span class="cv-row__date">2025</span></div>
+</div>
+</div>
+
+
+<div id="talks" class="research-section">
+<h2>Talks</h2>
+<h3>Invited review talks</h3>
+<ul>
+<li><em>Cosmology and Astrophysics from kSZ Tomography at the Current Frontier</em>. <a href="https://www.youtube.com/watch?v=qL0XGFCxA94">Link to YouTube video</a>. New Synergies in Multi-Probe Cosmology Conference. KITP, UC Santa Barbara, February 2026.</li>
+<li><em>Synergies with the cosmic microwave background</em>. <a href="https://indico.physics.lbl.gov/event/2769/contributions/8912/attachments/4452/6009/LBL%20Spec5%20Long.pdf">Link to slides</a>. Fundamental Physics from Future Spectroscopic Surveys: Stage-5 Galaxy Survey Conference. Lawrence Berkeley National Laboratory and UC Berkeley, 2024.</li>
+<li><em>The review of the kSZ effect</em>. <a href="https://docs.google.com/presentation/d/14d6CLiNuFxOZbGqnEh8rKAmuFXgdJRWUY9tNoEQr8wY/edit?slide=id.p#slide=id.p">Link to slides</a>. New Physics from Old Light: Illuminating the Universe with CMB Secondaries Conference. University of Cambridge, September 2024.</li>
+<li><em>Extracting Cosmology from CMB Secondaries</em>. <a href="https://sites.google.com/view/r3workshop-cosmology/2024-paris/programme-participants?authuser=0">Link to slides</a>. Reionisation in Relic Radiation (R<sup>3</sup>) Workshop. Institut d'Astrophysique Spatiale, Orsay, France (delivered remotely), May 2024.</li>
+</ul>
+<h3>Recent invited seminars, colloquia and conference talks</h3>
+<ul>
+<li><em>What do we really know about baryonic feedback?</em> (blackboard talk and discussion). New Cross-Correlation Perspectives on Cosmic Baryons. Workshop. Aspen Center for Physics, Aspen, Colorado, September 2026.</li>
+<li><em>The cosmic motions in every direction: measuring the large-scale velocity fields with CMB × LSS</em>. The Random Universe. Conference. Imperial College London, June 2026.</li>
+<li><em>Cosmology and Astrophysics from kSZ Tomography</em>. CITA at 40. Conference. CITA, Toronto, May 2026.</li>
+<li><em>Baryonic Feedback in the Era of CMB × LSS</em>. Seminar. UCSB, February 2026.</li>
+</ul>
+{% comment %} 10 items in 2 columns of 5 rows, read down each column. If you add or remove an item, change --rows so that rows x 2 still holds them all. {% endcomment %}
+<ul class="cv-grid cv-grid--2" style="--rows:5">
+<li>(Upcoming) Queen's University, early 2027.</li>
+<li>Columbia University, 1 December 2026.</li>
+<li>MIT, 24 November 2026. <a href="https://drive.google.com/file/d/1i2kkgw7JSS-POCsrMcoFhbQjHVsjIjE0/view?usp=sharing">Link to slides (most recent)</a>.</li>
+<li>DIPC, San Sebastián, Spain, March 2025.</li>
+<li>Imperial College London, January 2025.</li>
+<li>KICC, University of Cambridge, September 2024.</li>
+<li>KICP, University of Chicago, September 2024.</li>
+<li>Aspen Center for Physics, Aspen, August 2024.</li>
+<li>Kavli IPMU, University of Tokyo, April 2024.</li>
+<li>Boston University, February 2023.</li>
+</ul>
+<h3>Other conferences, seminars, colloquia and talks (includes invited<sup>∗</sup>)</h3>
+{% comment %} 12 items in 3 columns of 4 rows, read down each column. If you add or remove an item, change --rows so that rows x 3 still holds them all. {% endcomment %}
+<ul class="cv-grid cv-grid--3" style="--rows:4">
+<li>Yukawa Institute, Kyoto, 2023</li>
+<li><sup>∗</sup>USC, 2023</li>
+<li><sup>∗</sup>SLAC, 2023</li>
+<li><sup>∗</sup>McGill University, 2023</li>
+<li>Aspen Center for Physics, 2023</li>
+<li>UCSD, 2023</li>
+<li><sup>∗</sup>CCA Flatiron Institute, 2022</li>
+<li><sup>∗</sup>NYU, 2022</li>
+<li><sup>∗</sup>MPI Garching, 2022</li>
+<li><sup>∗</sup>University of Maryland, 2022</li>
+<li>Johns Hopkins, 2022 and 2025</li>
+<li>Perimeter, 2022–2026 (several)</li>
+</ul>
+<p class="cv-small">Not listed: Over 30 talks in the UK and the United States, from about 2018 to mid-2022.</p>
+</div>
+
+
+<div id="visits" class="research-section">
+<h2>Research programmes and visits</h2>
+<div class="cv-row">
+  <div class="cv-row__head"><span class="cv-row__title"><strong>Kavli Institute for Theoretical Physics, UC Santa Barbara</strong></span><span class="cv-row__date">12 Jan.–5 Mar. 2026</span></div>
+  <div class="cv-row__detail"><em>Exploring New Boundaries in Cosmology and Astrophysics: CMB and LSS Surveys</em>; review talk at its conference.</div>
+</div>
+<div class="cv-row">
+  <div class="cv-row__head"><span class="cv-row__title"><strong>Aspen Center for Physics</strong>, summer workshop participant</span><span class="cv-row__date">2021, 2023, 2024, 2026</span></div>
+</div>
+<div class="cv-row">
+  <div class="cv-row__head"><span class="cv-row__title"><strong>Visiting graduate researcher</strong></span><span class="cv-row__date">2017–2019</span></div>
+  <div class="cv-row__detail">CITA (2017); CCA, Flatiron Institute (2017, 2018); Johns Hopkins University (2018); Perimeter Institute (2019).</div>
+</div>
+</div>
+
+
+<div id="software" class="research-section">
+<h2>Software</h2>
+<div class="cv-row cv-row--current">
+  <div class="cv-row__head"><span class="cv-row__title"><strong><a href="https://kszx.readthedocs.io/en/latest/intro.html"><code>kszx</code></a></strong>, author</span><span class="cv-row__date">2025–present</span></div>
+  <div class="cv-row__detail">Public code for kSZ velocity reconstruction, used&nbsp;{% include cv-ref.html id="2612.02595" %}&nbsp;{% include cv-ref.html id="2611.21721" %}&nbsp;{% include cv-ref.html id="2609.17676" %}&nbsp;{% include cv-ref.html id="2605.18938" %}&nbsp;{% include cv-ref.html id="2604.04867" %} and&nbsp;{% include cv-ref.html id="2506.21657" %}. <a href="https://kszx.readthedocs.io/">Documentation</a>.</div>
+</div>
+<div class="cv-row cv-row--current">
+  <div class="cv-row__head"><span class="cv-row__title"><strong><a href="https://github.com/selimhotinli/class_delens"><code>CLASS_delens</code></a></strong>, author</span><span class="cv-row__date">2021–present</span></div>
+  <div class="cv-row__detail">Public extension of the CLASS code for delensed CMB spectra and lensing-reconstruction noise.</div>
+</div>
+<div class="cv-row">
+  <div class="cv-row__head"><span class="cv-row__title"><strong><a href="https://github.com/jcayuso/ReCCO"><code>ReCCO</code></a></strong>, author</span><span class="cv-row__date">2022</span></div>
+  <div class="cv-row__detail">Student-led public code for kSZ and moving lens velocity reconstruction.</div>
+</div>
+<p class="cv-small"><strong>Programming:</strong> Advanced knowledge of Python, C/C++, Fortran, Mathematica and Julia.</p>
+</div>
+
+
+{% assign pubs = site.data.publications %}
+{% assign papers = pubs | where: "list", "papers" %}
+{% assign collab = pubs | where: "list", "collaboration" %}
+{% assign n_all = papers.size | plus: collab.size %}
+{% assign n_fa = pubs | where: "filter", "first-author" | size %}
+{% assign n_single = pubs | where: "single_author", true | size %}
+{% assign n_adv = pubs | where: "filter", "student-led" | size %}
+{% assign n_col = pubs | where: "filter", "collaboration" | size %}
+<div id="publications" class="research-section">
+<h2>Publications</h2>
+<p>{{ n_all }} papers and preprints: {{ n_fa }} as first author, including {{ n_single }} as single author. Citations on INSPIRE, 30 October 2026: 1,903, with an h-index of 24.</p>
+<div class="research-nav cv-filters" role="group" aria-label="Filter publications">
+<a href="#publications" data-f="all" class="is-on">All {{ n_all }}</a>
+<a href="#publications" data-f="first-author">First author {{ n_fa }}</a>
+<a href="#publications" data-f="student-led">Student-led work {{ n_adv }}</a>
+<a href="#publications" data-f="collaboration">Collaboration and white papers {{ n_col }}</a>
+</div>
+
+<div class="cv-publist">
+<h3>Papers</h3>
+<ol class="cv-pubs">
+{% for p in papers %}<li id="pub-{{ p.arxiv }}" data-k="{{ p.filter }}"><span class="cv-pubs__n">[{{ forloop.index }}]</span><span>{{ p.authors }}, “<a href="https://arxiv.org/abs/{{ p.arxiv }}">{{ p.title }}</a>,” <span class="cv-pubs__where">{{ p.where }}.</span></span></li>
+{% endfor %}</ol>
+</div>
+
+<div class="cv-publist">
+<h3>Collaboration papers and white papers</h3>
+<ol class="cv-pubs">
+{% for p in collab %}<li id="pub-{{ p.arxiv }}" data-k="{{ p.filter }}"><span class="cv-pubs__n">[{{ papers.size | plus: forloop.index }}]</span><span>{{ p.authors }}, “<a href="https://arxiv.org/abs/{{ p.arxiv }}">{{ p.title }}</a>,” <span class="cv-pubs__where">{{ p.where }}.</span></span></li>
+{% endfor %}</ol>
+</div>
+
+<div class="cv-publist cv-thesis">
+<h3>Thesis</h3>
+<p class="cv-thesis__p"><strong>S. C. Hotinli</strong>, <em>New directions in cosmology and astrophysics</em>, PhD thesis, Imperial College London (2020), <a href="https://doi.org/10.25560/85382">doi:10.25560/85382</a>.</p>
+</div>
+</div>

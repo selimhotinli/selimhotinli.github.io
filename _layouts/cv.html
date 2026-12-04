@@ -1,0 +1,17 @@
+---
+layout: default
+---
+
+{% include base_path %}
+
+<div id="main" role="main">
+  {% include sidebar.html %}
+
+  <div class="archive">
+    <div class="cvc">
+      {{ content }}
+    </div>
+  </div>
+</div>
+
+<script src="{{ base_path }}/assets/js/cv.js"></script>
